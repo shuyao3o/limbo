@@ -1,0 +1,6 @@
+# 网页资源统一 LF，避免 Windows 下 CRLF 混入发布产物
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.zip binary

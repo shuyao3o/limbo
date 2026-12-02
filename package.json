@@ -1,0 +1,14 @@
+{
+  "name": "limbo",
+  "version": "1.0.1",
+  "private": true,
+  "description": "利姆波 Limbo — 输入 ID，算出你的锚点是用什么锁定的",
+  "scripts": {
+    "serve": "node _serve.js . 8901",
+    "build": "node build.js",
+    "pack": "node pack.js",
+    "release": "node build.js && node pack.js"
+  },
+  "keywords": ["shindanmaker", "canvas", "xiaohongshu", "minitool"],
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,16 @@
+# 构建产物
+/dist/
+
+# 发布包走 GitHub Releases，不进仓库
+*.zip
+limbo-*.zip
+
+# 官方打包工具包（第三方工具，不随项目分发）
+/.skill/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

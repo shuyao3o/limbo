@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="version" content="1.0.1" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<title>利姆波 Limbo</title>
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body class="lang-cn">
+
+<img id="bg" class="bg" src="./assets/bg.png" alt="" />
+
+<button id="lang-btn" type="button" class="lang-switch">EN</button>
+
+<!-- 入口 -->
+<section id="screen-start" class="screen">
+  <div class="entry">
+    <h1 id="title-cn" class="title-cn">利姆波</h1>
+    <p id="title-en" class="title-en">Limbo</p>
+
+    <form id="diag-form" autocomplete="off">
+      <input id="name-input" type="text" maxlength="24" placeholder="输入ID"
+             aria-label="输入ID" spellcheck="false" />
+      <button id="lock-btn" type="submit">锁定</button>
+    </form>
+  </div>
+</section>
+
+<!-- 结果 -->
+<section id="screen-result" class="screen" hidden>
+  <div id="stage" class="stage"></div>
+  <p id="special" class="special" hidden></p>
+
+  <div class="actions">
+    <button id="save-btn" type="button" class="ghost">保存结果</button>
+    <button id="again-btn" type="button" class="ghost">更换ID</button>
+  </div>
+</section>
+
+<!-- 提示 -->
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="./data.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
